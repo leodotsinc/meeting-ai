@@ -86,7 +86,7 @@
       "fast-glob": "$fast-glob"
     },
     "prisma": {
-      "mysql2": "3.23.1"
+      "mysql2": "3.25.0"
     },
     "@prisma/config": {
       "deepmerge-ts": "8.0.0"
